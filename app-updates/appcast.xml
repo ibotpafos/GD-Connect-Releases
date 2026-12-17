@@ -4,36 +4,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>GD Connect</title>
         <item>
-            <title>0.15.2</title>
-            <pubDate>Fri, 18 Dec 2026 01:41:28 +0300</pubDate>
-            <link>https://github.com/ibotpafos/GD-Connect-Releases/releases/tag/gdconnect-v0.15.2</link>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>0.15.2</sparkle:shortVersionString>
+            <title>0.15.5</title>
+            <pubDate>Fri, 18 Dec 2026 02:33:38 +0300</pubDate>
+            <link>https://github.com/ibotpafos/GD-Connect-Releases/releases/tag/gdconnect-v0.15.5</link>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>0.15.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[GD Connect 0.15.2
+            <description sparkle:format="markdown"><![CDATA[GD Connect 0.15.5
 
-Обновили библиотеку в светлой и тёмной темах. У поиска теперь одна
-подложка, кнопки установки стали крупнее, а карточки получили цветовые
-акценты. На macOS 26 и новее панель фильтров и кнопки используют Liquid Glass.
-
-Библиотекой можно пользоваться после восстановления очереди, пока идёт
-проверка сервера. Проверка ZIP и сборка обновлений требуют меньше памяти.
-Если доступна дельта и найден проверенный исходный архив, загрузится
-только разница между версиями. При необходимости загрузится полный пакет.
-
-Сохраняются настройки и очередь. Как и в 0.13.8, отдельный Riser скрыт,
-а установленные копии остаются на диске для существующих проектов.
-
-Это тестовый выпуск без нотариализации Apple. При первой ручной установке
-macOS может запросить дополнительное подтверждение.
+При прокрутке каталога карточки используют более простую отрисовку обложек.
+Для подписи и кнопки в карточке приложение один раз определяет состояние
+установки и совместимость продукта. Менять настройки не требуется.
 ]]></description>
-            <enclosure url="https://github.com/ibotpafos/GD-Connect-Releases/releases/download/gdconnect-v0.15.2/GDConnect-0.15.2-macOS-universal.zip" length="39424499" type="application/octet-stream" sparkle:edSignature="gAVGOqvrVGvnfcj1Q6AZoJNn9smFQYHAgpv8bLVc1qHJSrxqw9QzIvbdl0xIxh//szMc5gOM9MIVMsfe0e+LCg=="></enclosure>
+            <enclosure url="https://github.com/ibotpafos/GD-Connect-Releases/releases/download/gdconnect-v0.15.5/GDConnect-0.15.5-macOS-universal.zip" length="39457234" type="application/octet-stream" sparkle:edSignature="i7ObR6PDgnCKGChE4D030+tdyzs9cRGqVuEpuCZDIsOqORPaLrsuvcNJm6vqu0I+wuDL4YpvNxW5ekVYZaTqCA=="></enclosure>
             <sparkle:deltas>
-                <enclosure url="https://github.com/ibotpafos/GD-Connect-Releases/releases/download/gdconnect-v0.15.2/GD-Connect34-31.delta" sparkle:deltaFrom="31" length="871126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OHpO1GoNT420eSXqZ5TfHx1Z0tQUGPUaFnEaAeAJaeGHleqfGyEQSjZ7AFWlJDOwb0nn5ZfTDW1zGT44g4zqBA=="></enclosure>
+                <enclosure url="https://github.com/ibotpafos/GD-Connect-Releases/releases/download/gdconnect-v0.15.5/GD-Connect37-34.delta" sparkle:deltaFrom="34" length="488890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YXDTe++FGlQoYIRN5nmGudfxoa5pNmqFHURQcc2551O0JNq0iX4te+1TIEeSAw4nnqkhK4exC/1zHVYDL/8QBQ=="></enclosure>
+                <enclosure url="https://github.com/ibotpafos/GD-Connect-Releases/releases/download/gdconnect-v0.15.5/GD-Connect37-31.delta" sparkle:deltaFrom="31" length="921078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uMjIs4CmB0/95qoT/bLBkKugOkhfzjATsy5CDQbS0e7qx2MaCe1aEeGhohUHjboxKNbUUa7tFyVB05QNXmljDA=="></enclosure>
             </sparkle:deltas>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ulVb1xLdqE5vJxBGz6tqqXuCcYXUr1CKyxaF4sdhlB7+GhHsmYB+vjbwAgXPKUSUPE3MEeacOCvUFhmpoFEpBg==
-length: 3167
+edSignature: ZVu4C7PMIBA1qtXoe10SGwTOUkV7nl2UkSE678UWqQ0M7jj3VUhzEXzr8bxYvpS9Ppss2ngdRLaAeMs0xAEiAA==
+length: 2626
 -->
