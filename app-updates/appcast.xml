@@ -4,22 +4,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>GD Connect</title>
         <item>
-            <title>0.13.8</title>
-            <pubDate>Fri, 18 Dec 2026 01:29:08 +0300</pubDate>
-            <link>https://github.com/ibotpafos/GD-Connect-Releases/releases/tag/gdconnect-v0.13.8</link>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>0.13.8</sparkle:shortVersionString>
+            <title>0.15.2</title>
+            <pubDate>Fri, 18 Dec 2026 01:41:28 +0300</pubDate>
+            <link>https://github.com/ibotpafos/GD-Connect-Releases/releases/tag/gdconnect-v0.15.2</link>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>0.15.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[GD Connect 0.13.8
+            <description sparkle:format="markdown"><![CDATA[GD Connect 0.15.2
 
-Отдельный Riser убран из библиотеки, поиска и автоматических обновлений. Незавершённые загрузки Riser больше не возобновляются.
+Обновили библиотеку в светлой и тёмной темах. У поиска теперь одна
+подложка, кнопки установки стали крупнее, а карточки получили цветовые
+акценты. На macOS 26 и новее панель фильтров и кнопки используют Liquid Glass.
 
-Уже установленные AU и VST3 остаются на диске для существующих проектов. Эффект Riser внутри GD Paint по-прежнему доступен.
+Библиотекой можно пользоваться после восстановления очереди, пока идёт
+проверка сервера. Проверка ZIP и сборка обновлений требуют меньше памяти.
+Если доступна дельта и найден проверенный исходный архив, загрузится
+только разница между версиями. При необходимости загрузится полный пакет.
+
+Сохраняются настройки и очередь. Как и в 0.13.8, отдельный Riser скрыт,
+а установленные копии остаются на диске для существующих проектов.
+
+Это тестовый выпуск без нотариализации Apple. При первой ручной установке
+macOS может запросить дополнительное подтверждение.
 ]]></description>
-            <enclosure url="https://github.com/ibotpafos/GD-Connect-Releases/releases/download/gdconnect-v0.13.8/GDConnect-0.13.8-macOS-universal.zip" length="39281897" type="application/octet-stream" sparkle:edSignature="pFUw3B6vRjQFXVGjv79kvEk6YJd1hRSFtLime1TFTAT5tpEdxZ+ip1bmPiue+kDl6s42qCNV1/+huiONZyy1Cw=="></enclosure>
+            <enclosure url="https://github.com/ibotpafos/GD-Connect-Releases/releases/download/gdconnect-v0.15.2/GDConnect-0.15.2-macOS-universal.zip" length="39424499" type="application/octet-stream" sparkle:edSignature="gAVGOqvrVGvnfcj1Q6AZoJNn9smFQYHAgpv8bLVc1qHJSrxqw9QzIvbdl0xIxh//szMc5gOM9MIVMsfe0e+LCg=="></enclosure>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ibotpafos/GD-Connect-Releases/releases/download/gdconnect-v0.15.2/GD-Connect34-31.delta" sparkle:deltaFrom="31" length="871126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OHpO1GoNT420eSXqZ5TfHx1Z0tQUGPUaFnEaAeAJaeGHleqfGyEQSjZ7AFWlJDOwb0nn5ZfTDW1zGT44g4zqBA=="></enclosure>
+            </sparkle:deltas>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kDVmd77yI+Q5HdVtq6JF07FUR2eUMYlHBCYeP1sptUGpFc/sOnYoTAgMlGHEKr//4MZ9qte7eg4Dz0dfJgWRBw==
-length: 1728
+edSignature: ulVb1xLdqE5vJxBGz6tqqXuCcYXUr1CKyxaF4sdhlB7+GhHsmYB+vjbwAgXPKUSUPE3MEeacOCvUFhmpoFEpBg==
+length: 3167
 -->
